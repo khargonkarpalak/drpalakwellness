@@ -18,7 +18,7 @@ var POSTS = [
   {
     "file": "pcod-diet-chart-indian-food.html",
     "category": "Healthy Living Guides",
-    "title": "PCOD Diet Chart: A 7-Day Plan with Everyday Indian Food",
+    "title": "PMOS (PCOD) Diet Chart: 7-Day Indian Food Plan",
     "date": "2026-12-30",
     "cover": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=70",
     "summary": "A full week of normal home food, a simple food list, and honest answers on weight loss, rice, milk and seeds."
