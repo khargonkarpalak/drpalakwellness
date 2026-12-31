@@ -8,6 +8,14 @@
 */
 var POSTS = [
   {
+    "file": "thyroid-diet-chart-indian-food.html",
+    "category": "Healthy Living Guides",
+    "title": "Thyroid Diet Chart: 7-Day Indian Food Plan",
+    "date": "2026-12-31",
+    "cover": "https://images.unsplash.com/photo-1741376509047-66dae5df90f9?auto=format&fit=crop&w=800&q=70",
+    "summary": "A week of home food planned around your thyroid tablet, with straight answers on gobhi, soya, chai and salt."
+  },
+  {
     "file": "sujok-therapy.html",
     "category": "Wellness Articles",
     "title": "Sujok Therapy: Points Chart, Uses, Side Effects and Evidence",
