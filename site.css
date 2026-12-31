@@ -100,7 +100,8 @@ header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid 
 .orb i+i{background:none;border:2px solid #f2a878;opacity:0;transition:none}
 .orb.in i:first-child{transform:scale(2.1);transition:transform 4s cubic-bezier(.4,0,.5,1)}.orb.out i:first-child{transform:scale(1);transition:transform 6s cubic-bezier(.4,0,.5,1)}
 .orb.out i+i{animation:hum 2s linear infinite}.orb.out i+i+i{animation-delay:1s}@keyframes hum{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.6);opacity:0}}
-.reg{color:var(--soft);margin:-8px 0 18px;font-weight:500}
+.reg{color:var(--soft);margin:-8px 0 18px;line-height:1.45}
+.regbox{margin:0 0 30px;border-left:3px solid var(--copper);padding-left:18px;display:grid;gap:12px}.regbox dt{font-weight:600;color:var(--plum)}.regbox dd{margin:0;color:var(--soft);line-height:1.4}
 
 @media(prefers-reduced-motion:no-preference){
 .collage figure{animation:open 1s cubic-bezier(.6,0,.2,1) both}.collage .c2{animation-delay:.12s}.collage .c3{animation-delay:.24s}.collage .c4{animation-delay:.36s}.collage .ph{animation:settle 7s cubic-bezier(.1,.6,.3,1) both}}
